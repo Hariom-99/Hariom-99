@@ -61,14 +61,7 @@
 ---
 
 
-### 📊 GitHub Stats
 
-<div align="center">
-
-  <!-- GitHub Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hariom-99&theme=react&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 
 <p align="center">
